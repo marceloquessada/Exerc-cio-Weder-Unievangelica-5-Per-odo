@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <title>Exercícios Unificados – HTML & CSS (PT) — sem Exercício 26</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    :root{
+      --bg:#0f172a; --card:#111827; --ink:#e5e7eb; --muted:#9ca3af; --brand:#3b82f6; --brand2:#f59e0b;
+    }
+    html,body{margin:0; font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans";}
+    body{background:linear-gradient(180deg,#0b1222 0%, #0f172a 100%); color:var(--ink)}
+    header{position:sticky; top:0; z-index:10; background:rgba(17,24,39,.9); backdrop-filter:saturate(140%) blur(6px); border-bottom:1px solid #1f2937}
+    header .wrap{max-width:1100px; margin:auto; padding:10px 16px; display:flex; gap:16px; align-items:center; flex-wrap:wrap}
+    h1,h2,h3,h4{margin:.6em 0 .35em}
+    nav{overflow:auto; white-space:nowrap}
+    nav a{display:inline-block; color:#c7d2fe; background:#1f2937; border:1px solid #374151; padding:6px 10px; margin:4px; border-radius:999px; text-decoration:none; font-size:13px}
+    nav a:hover{background:#273449}
+    main{max-width:1100px; margin:20px auto; padding:0 16px 40px}
+    section{background:var(--card); border:1px solid #1f2937; border-radius:14px; padding:18px; margin:18px 0}
+    .muted{color:var(--muted); font-size:.95em}
+    .rule{border:none;border-top:2px dashed #334155; margin:14px 0}
+    .gallery{display:flex; gap:10px; flex-wrap:wrap; align-items:flex-start}
+    .gallery img{display:block; max-width:100%; height:auto; border-radius:10px; border:1px solid #1f2937}
+    .vstack{display:flex; flex-direction:column; gap:10px}
+    table{width:100%; border-collapse:collapse; margin:10px 0; background:#0f172a}
+    th,td{border:1px solid #374151; padding:8px; text-align:left; vertical-align:top}
+    thead th{background:#1f2937}
+    tfoot td{background:#111827; font-weight:700}
+    code,kbd,pre{background:#0b1220; color:#e2e8f0; border:1px solid #1e293b; border-radius:8px}
+    code,kbd{padding:2px 6px}
+    pre{padding:10px; overflow:auto}
+    .hint{border-left:4px solid var(--brand2); padding-left:10px}
+    .center{text-align:center}
+    .grid2{display:grid; grid-template-columns: 1fr 1fr; gap:12px}
+    @media (max-width:840px){ .grid2{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <strong>Exercícios Unificados (PT)</strong>
+    <nav aria-label="Navegação dos exercícios">
+      <a href="#ex1">1</a><a href="#ex2">2</a><a href="#ex3">3</a><a href="#ex4">4</a><a href="#ex5">5</a>
+      <a href="#ex6">6</a><a href="#ex7">7</a><a href="#ex8">8</a><a href="#ex9">9</a><a href="#ex10">10</a>
+      <a href="#ex11">11</a><a href="#ex12">12</a><a href="#ex13">13</a><a href="#ex14">14</a><a href="#ex15">15</a>
+      <a href="#ex16">16</a><a href="#ex17">17</a><a href="#ex18">18</a><a href="#ex19">19</a><a href="#ex20">20</a>
+      <a href="#ex21">21</a><a href="#ex22">22</a><a href="#ex23">23</a><a href="#ex24">24</a><a href="#ex25">25</a>
+      <a href="#ex28">28</a><a href="#ex29">29</a><a href="#ex30a">30-Áudio</a><a href="#ex30b">30-Vídeo</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- EX 1 -->
+  <section id="ex1">
+    <h1>Exercício 1: Página Simples</h1>
+    <h2>Olá, Mundo!</h2>
+    <p>Bem-vindo! Esta página reúne todos os exercícios em um único arquivo para facilitar a revisão e a navegação.</p>
+  </section>
+
+  <!-- EX 2 -->
+  <section id="ex2">
+    <h1>Exercício 2: Formatação de Texto</h1>
+    <p>
+      <b>Exemplo em negrito com &lt;b&gt;.</b><br>
+      <i>Exemplo em itálico com &lt;i&gt;.</i><br>
+      <strong>Exemplo com ênfase semântica &lt;strong&gt;.</strong>
+    </p>
+  </section>
+
+  <!-- EX 3 -->
+  <section id="ex3">
+    <h1>Exercício 3: Citações e Definições</h1>
+    <p><dfn>Desenvolvimento Web</dfn> é o processo de construir e manter sites e aplicações.</p>
+    <blockquote>
+      “A simplicidade é o último grau de sofisticação.”
+      <br><cite>— Leonardo da Vinci</cite>
+    </blockquote>
+  </section>
+
+  <!-- EX 4 -->
+  <section id="ex4">
+    <h1>Exercício 4: Títulos e Regras Horizontais</h1>
+    <h2>Subtítulo H2</h2><hr class="rule">
+    <h3>Subtítulo H3</h3><hr class="rule">
+    <h4>Subtítulo H4</h4><hr class="rule">
+  </section>
+
+  <!-- EX 5 -->
+  <section id="ex5">
+    <h1>Exercício 5: Citação e Riscado</h1>
+    <blockquote>“Qualidade é fazer certo quando ninguém está olhando.”</blockquote>
+    <p>Palavra corrigida: <s>incorreta</s>.</p>
+  </section>
+
+  <!-- EX 6 -->
+  <section id="ex6">
+    <h1>Exercício 6: Sobrescrito e Subscrito</h1>
+    <p>Fórmula da água: H<sub>2</sub>O. Exemplo de expoente: 2<sup>10</sup> = 1024.</p>
+  </section>
+
+  <!-- EX 7 -->
+  <section id="ex7">
+    <h1>Exercício 7: Espaços em Branco</h1>
+    <p>HTML colapsa espaços. Para quebrar linhas, use <code>&lt;br&gt;</code>:</p>
+    <p>Linha 1<br>Linha 2<br>Linha 3</p>
+    <p>Para “espaços fixos”, use <code>&amp;nbsp;</code>: A&nbsp;&nbsp;&nbsp;B&nbsp;&nbsp;C</p>
+  </section>
+
+  <!-- EX 8 -->
+  <section id="ex8">
+    <h1>Exercício 8: Listas</h1>
+    <h3>Frutas que eu amo (ul)</h3>
+    <ul>
+      <li>Manga</li><li>Morango</li><li>Uva</li><li>Abacaxi</li><li>Banana</li>
+    </ul>
+    <h3>Frutas que quero experimentar (ol)</h3>
+    <ol>
+      <li>Carambola</li><li>Physalis</li><li>Jabuticaba</li>
+    </ol>
+  </section>
+
+  <!-- EX 9 -->
+  <section id="ex9">
+    <h1>Exercício 9: Imagens e Links</h1>
+    <div class="vstack">
+      <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?w=1000&q=80" alt="Lugar no litoral" style="max-width:420px">
+      <p>Veja mais em <a href="https://www.lonelyplanet.com" target="_blank" rel="noopener">Lonely Planet</a>.</p>
+    </div>
+  </section>
+
+  <!-- EX 10 -->
+  <section id="ex10">
+    <h1>Exercício 10: Abreviações</h1>
+    <p><abbr title="HyperText Markup Language">HTML</abbr> é a linguagem de marcação da Web.</p>
+    <p>Outras: <abbr title="Cascading Style Sheets">CSS</abbr>, <abbr title="JavaScript">JS</abbr>, <abbr title="Application Programming Interface">API</abbr>.</p>
+  </section>
+
+  <!-- EX 11 -->
+  <section id="ex11">
+    <h1>Exercício 11: Lista de Definições</h1>
+    <dl>
+      <dt>Frontend</dt><dd>Parte visual e interativa (UI/UX).</dd>
+      <dt>Backend</dt><dd>Lado do servidor, regras de negócio e dados.</dd>
+      <dt>Full‑stack</dt><dd>Profissional que atua em frontend e backend.</dd>
+    </dl>
+  </section>
+
+  <!-- EX 12 -->
+  <section id="ex12">
+    <h1>Exercício 12: Exemplo de Elemento HTML</h1>
+    <p class="hint">A tag <code>&lt;example&gt;</code> não existe. Use <code>&lt;pre&gt;</code> e <code>&lt;code&gt;</code> para mostrar código:</p>
+    <pre><code>&lt;p&gt;Isto é um parágrafo.&lt;/p&gt;</code></pre>
+  </section>
+
+  <!-- EX 13 -->
+  <section id="ex13">
+    <h1>Exercício 13: Listas Aninhadas</h1>
+    <ul>
+      <li>Exercícios
+        <ol><li>Aquecer</li><li>Executar</li><li>Alongar</li></ol>
+      </li>
+      <li>Leitura
+        <ol><li>Escolher livro</li><li>Definir meta</li><li>Anotar insights</li></ol>
+      </li>
+    </ul>
+  </section>
+
+  <!-- EX 14 -->
+  <section id="ex14">
+    <h1>Exercício 14: Lista Ordenada – Bolo</h1>
+    <ol>
+      <li>Separar ingredientes</li><li>Misturar a massa</li><li>Preaquecer o forno</li><li>Assar</li><li>Esfriar</li>
+    </ol>
+  </section>
+
+  <!-- EX 15 -->
+  <section id="ex15">
+    <h1>Exercício 15: Lista Não Ordenada – Compras</h1>
+    <ul>
+      <li>Arroz</li><li>Feijão</li><li>Leite</li><li>Ovos</li><li>Pão</li><li>Frutas</li>
+    </ul>
+  </section>
+
+  <!-- EX 16 -->
+  <section id="ex16">
+    <h1>Exercício 16: Tabela Básica</h1>
+    <h3>Meus Livros Favoritos</h3>
+    <table aria-label="Livros">
+      <thead><tr><th>Título</th><th>Autor</th><th>Ano</th></tr></thead>
+      <tbody>
+        <tr><td>Clean Code</td><td>R. Martin</td><td>2008</td></tr>
+        <tr><td>The Design of Everyday Things</td><td>D. Norman</td><td>2013</td></tr>
+        <tr><td>You Don't Know JS</td><td>K. Simpson</td><td>2015</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- EX 17 -->
+  <section id="ex17">
+    <h1>Exercício 17: Borda e Fundo na Tabela</h1>
+    <h3>Lista de Compras (tabela estilizada)</h3>
+    <!-- Atributos solicitados (legado, apenas didático) -->
+    <table border="1" bgcolor="#0b1222" cellspacing="0" cellpadding="6">
+      <tr><th>Item</th><th>Qtd</th></tr>
+      <tr><td>Arroz</td><td>2</td></tr>
+      <tr><td>Feijão</td><td>1</td></tr>
+      <tr><td>Leite</td><td>6</td></tr>
+      <tr><td>Pão</td><td>10</td></tr>
+      <tr><td>Maçã</td><td>8</td></tr>
+    </table>
+    <p class="muted">Obs.: hoje preferimos CSS para borda/cor, mas o exercício pede os atributos.</p>
+  </section>
+
+  <!-- EX 18 -->
+  <section id="ex18">
+    <h1>Exercício 18: Tabela Longa – Despesas Mensais</h1>
+    <table aria-label="Despesas mensais">
+      <thead>
+        <tr>
+          <th>Categoria</th><th>Jan</th><th>Fev</th><th>Mar</th><th>Abr</th><th>Mai</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Aluguel</td><td>1200</td><td>1200</td><td>1200</td><td>1200</td><td>1200</td></tr>
+        <tr><td>Energia</td><td>210</td><td>198</td><td>220</td><td>205</td><td>215</td></tr>
+        <tr><td>Água</td><td>90</td><td>85</td><td>92</td><td>88</td><td>93</td></tr>
+        <tr><td>Internet</td><td>120</td><td>120</td><td>120</td><td>120</td><td>120</td></tr>
+        <tr><td>Alimentação</td><td>650</td><td>630</td><td>670</td><td>640</td><td>660</td></tr>
+        <tr><td>Transporte</td><td>300</td><td>320</td><td>290</td><td>310</td><td>305</td></tr>
+        <tr><td>Lazer</td><td>150</td><td>120</td><td>180</td><td>130</td><td>160</td></tr>
+        <tr><td>Saúde</td><td>180</td><td>180</td><td>180</td><td>180</td><td>180</td></tr>
+        <tr><td>Educação</td><td>200</td><td>200</td><td>200</td><td>200</td><td>200</td></tr>
+        <tr><td>Outros</td><td>90</td><td>110</td><td>75</td><td>95</td><td>100</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- EX 19 -->
+  <section id="ex19">
+    <h1>Exercício 19: Colspan – Grade de Aulas</h1>
+    <table aria-label="Grade de aulas">
+      <thead>
+        <tr><th colspan="6" class="center">Horários da Semana</th></tr>
+        <tr>
+          <th>Horário</th><th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>08:00</td><td>Matemática</td><td>História</td><td>Biologia</td><td>Geografia</td><td>Química</td></tr>
+        <tr><td>10:00</td><td>Física</td><td>Português</td><td>Artes</td><td>Inglês</td><td>Ed. Física</td></tr>
+        <tr><td>14:00</td><td>Projeto</td><td>Projeto</td><td>Projeto</td><td>Projeto</td><td>Projeto</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- EX 20 -->
+  <section id="ex20">
+    <h1>Exercício 20: Rowspan – Equipe</h1>
+    <table aria-label="Equipe">
+      <thead><tr><th>Membro</th><th>Responsabilidade</th></tr></thead>
+      <tbody>
+        <tr>
+          <td rowspan="3">Ana</td>
+          <td>Frontend</td>
+        </tr>
+        <tr><td>Design System</td></tr>
+        <tr><td>Acessibilidade</td></tr>
+        <tr><td>Bruno</td><td>Backend</td></tr>
+        <tr><td>Carla</td><td>QA/Testes</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- EX 21 -->
+  <section id="ex21">
+    <h1>Exercício 21: thead / tbody / tfoot – Vendas</h1>
+    <table aria-label="Relatório de vendas">
+      <thead>
+        <tr><th>Produto</th><th>Qtd</th><th>Preço</th><th>Total</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Pneu A</td><td>10</td><td>350</td><td>3500</td></tr>
+        <tr><td>Pneu B</td><td>6</td><td>420</td><td>2520</td></tr>
+        <tr><td>Alinhamento</td><td>8</td><td>120</td><td>960</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td colspan="3" class="center">Total Geral</td><td>6.980</td></tr>
+      </tfoot>
+    </table>
+  </section>
+
+  <!-- EX 22 -->
+  <section id="ex22">
+    <h1>Exercício 22: Largura e Espaçamento – Cardápio</h1>
+    <!-- usando WIDTH e CELLSPACING (legado) -->
+    <table width="80%" cellspacing="6" cellpadding="6" align="center">
+      <tr><th>Prato</th><th>Descrição</th><th>Preço</th></tr>
+      <tr><td>Prato Feito</td><td>Arroz, feijão, bife e salada</td><td>R$ 24</td></tr>
+      <tr><td>Strogonoff</td><td>Frango ao molho + batata palha</td><td>R$ 30</td></tr>
+      <tr><td>Lasanha</td><td>Bolonhesa com queijo</td><td>R$ 35</td></tr>
+      <tr><td>Salada Caesar</td><td>Alface, frango, croutons, parmesão</td><td>R$ 28</td></tr>
+      <tr><td>Sopa do dia</td><td>Consultar sabor</td><td>R$ 18</td></tr>
+    </table>
+    <p class="muted center">Hoje preferimos CSS para largura/espaçamento, mas o exercício pede os atributos.</p>
+  </section>
+
+  <!-- EX 23 -->
+  <section id="ex23">
+    <h1>Exercício 23: Adicionando Imagens</h1>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80" alt="Montanhas ao pôr do sol" width="260">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80" alt="Praia com ondas" width="260">
+      <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80" alt="Floresta com luz" width="260">
+    </div>
+  </section>
+
+  <!-- EX 24 -->
+  <section id="ex24">
+    <h1>Exercício 24: Alinhando Imagens Horizontalmente</h1>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80" alt="Ilha tropical 1" width="240">
+      <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=600&q=80" alt="Ilha tropical 2" width="240">
+      <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?w=600&q=80" alt="Ilha tropical 3" width="240">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="Ilha tropical 4" width="240">
+    </div>
+  </section>
+
+  <!-- EX 25 -->
+  <section id="ex25">
+    <h1>Exercício 25: Alinhando Imagens Verticalmente</h1>
+    <div class="vstack">
+      <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?w=800&q=80" alt="Animal 1" width="320">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80" alt="Animal 2" width="320">
+      <img src="https://images.unsplash.com/photo-1456926631375-92c8ce872def?w=800&q=80" alt="Animal 3" width="320">
+    </div>
+  </section>
+
+  <!-- EX 28 (27 não veio no enunciado) -->
+  <section id="ex28">
+    <h1>Exercício 28: &lt;figure&gt; e &lt;figcaption&gt;</h1>
+    <div class="grid2">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800&q=80" alt="Retrato artístico" width="100%">
+        <figcaption>Figura 1 — Retrato com luz natural.</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80" alt="Paisagem de montanha" width="100%">
+        <figcaption>Figura 2 — Paisagem ao amanhecer.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- EX 29 -->
+  <section id="ex29">
+    <h1>Exercício 29: Altura e Largura de Imagens</h1>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&q=80" alt="Floresta" width="200" height="120">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80" alt="Praia" width="260" height="160">
+      <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?w=1200&q=80" alt="Tropical" width="320" height="200">
+    </div>
+    <p class="muted">Definir ambos (width/height) pode distorcer se não respeitar a proporção. Em geral, prefira CSS.</p>
+  </section>
+
+  <!-- EX 30 (Áudio) -->
+  <section id="ex30a">
+    <h1>Exercício 30: Áudio em HTML5</h1>
+    <p>Exemplo com controles:</p>
+    <audio controls>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+      Seu navegador não suporta o elemento <code>audio</code>.
+    </audio>
+  </section>
+
+  <!-- EX 30 (Vídeo) -->
+  <section id="ex30b">
+    <h1>Exercício 30: Vídeo em HTML5</h1>
+    <p>Exemplo com controles (Big Buck Bunny – domínio público):</p>
+    <video controls width="560" poster="https://peach.blender.org/wp-content/uploads/title_anouncement.jpg?x11217">
+      <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+      Seu navegador não suporta o elemento <code>video</code>.
+    </video>
+  </section>
+
+</main>
+
+<footer class="center muted" style="padding:20px">
+  Exercícios unificados em português — <strong>Exercício 26 removido</strong> • Observação: o exercício 27 não foi fornecido no enunciado.
+</footer>
+
+</body>
+</html>
